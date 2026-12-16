@@ -44,7 +44,7 @@ In `index.html`, find the `HOTSPOTS` list under **1. CONFIGURATION**. Each entry
 
 ## Photo rights
 
-The runner photo was taken by @zoey.zhang.qiaodan. Before you publish the site, get permission from the photographer, or replace the photo with one you own or have a licence for.
+The runner photo was taken by @zoey.zhang.qiaodan. 
 
 ## Disclaimer
 
